@@ -1,0 +1,9 @@
+This is a longer test documents for a samll RAG demo. The goal is to see whether retrieval returns only the most relevant parts instead of printing everything. The document contains several topics so we can test search behavior.
+
+First Topic: University and city facts.'
+Gothenburg University is mentioned here as a placeholder example. Gothenburg is a city in Sweden, and Anaconda is also mentioned, but only as a word in this text. This section exists so a query like "Which university is mentioned?"8 can find the right chunk.
+
+Second Topic: cooking and shopping.
+I went to a grocery store to buy rice, lentils, tomatoes, and yogurt. The recipe idea was a simple bowl: rice at the bottom, lentils with spices, chopped tomatoes, and a spoon of yogurt. The important keywords are grocery store, rice, lentils, tomatoes and yogurt. A query about "what" ingredients were bought" should match this section.
+
+
